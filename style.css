@@ -1,0 +1,100 @@
+/* Background Purple + Pink */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #854dbd, #ff77cc);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main Card */
+.container {
+  width: 350px;
+  padding: 25px;
+  background: rgba(133, 22, 155, 0.534);
+  border-radius: 15px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+  text-align: center;
+  color: rgb(23, 23, 24);
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+/* Input Box */
+.input-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.input-box button {
+  padding: 10px 15px;
+  border: none;
+  background: #4c34a1;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.input-box button:hover {
+  background: #ff2d8d;
+}
+
+/* Task List */
+ul {
+  padding: 0;
+}
+
+li {
+  list-style: none;
+  background: rgba(255, 255, 255, 0.2);
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  color: rgb(15, 15, 15);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete-btn {
+  background: #ff0066;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #cc0052;
+}
+
+/* Popup Message */
+#popup {
+  position: fixed;
+  top: 20px;
+  right: -400px;
+  padding: 12px 20px;
+  background: #7b2cbf;
+  color: white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+  font-weight: bold;
+  transition: 0.5s;
+}
